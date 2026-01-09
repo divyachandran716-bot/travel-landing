@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Landing Page</title>
+  <style>
+    :root {
+      --primary: #2bb673;
+      --dark: #0f172a;
+      --muted: #64748b;
+      --bg: #f8fafc;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+      border-radius: 1rem;
+    }
+
+    section {
+      padding: 3rem 1.5rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* EXPERIENCE */
+    .experience {
+      display: grid;
+      gap: 2rem;
+    }
+
+    .stats {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .stat {
+      background: #fff;
+      padding: 1rem 1.5rem;
+      border-radius: 1rem;
+      text-align: center;
+      flex: 1;
+    }
+
+    .stat h3 {
+      color: var(--primary);
+      font-size: 1.5rem;
+    }
+
+    /* DESTINATIONS */
+    .destinations h2 {
+      text-align: center;
+    }
+
+    .cards {
+      display: grid;
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 1.2rem;
+      padding: 1rem;
+    }
+
+    .card h4 {
+      margin-top: 0.8rem;
+      font-size: 1.1rem;
+    }
+
+    .card span {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* DISCOVER */
+    .discover {
+      display: grid;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .discover button {
+      margin-top: 1.2rem;
+      padding: 0.7rem 1.5rem;
+      background: var(--primary);
+      border: none;
+      color: #fff;
+      border-radius: 2rem;
+      cursor: pointer;
+    }
+
+    /* TESTIMONIAL */
+    .testimonial {
+      display: grid;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    /* SUBSCRIBE */
+    .subscribe {
+      background: var(--primary);
+      color: #fff;
+      border-radius: 1.5rem;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      margin: 3rem 1.5rem;
+    }
+
+    .subscribe form {
+      margin-top: 1.5rem;
+      display: flex;
+      background: #fff;
+      border-radius: 2rem;
+      overflow: hidden;
+      max-width: 400px;
+      margin-inline: auto;
+    }
+
+    .subscribe input {
+      flex: 1;
+      padding: 0.7rem 1rem;
+      border: none;
+      outline: none;
+    }
+
+    .subscribe button {
+      padding: 0.7rem 1.5rem;
+      background: var(--dark);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+
+    footer {
+      padding: 2rem 1.5rem;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* TABLET */
+    @media (min-width: 768px) {
+      .experience,
+      .discover,
+      .testimonial {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .cards {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- EXPERIENCE -->
+  <section class="experience">
+    <img src="Image/holidays-travel-friends-and-tourism-concept-happy-MA8DNVM-1-e1627472693254.jpg" alt="Experience" />
+    <div>
+      <h2>Our Experience<br>Provide You Best Memory.</h2>
+      <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration.</p>
+      <div class="stats">
+        <div class="stat"><h3>22</h3><p>Years Experience</p></div>
+        <div class="stat"><h3>150K</h3><p>Happy Customers</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS -->
+  <section class="destinations">
+    <h2>Explore Our Popular Places</h2>
+    <p style="text-align:center">There are many variations of passages of Lorem Ipsum available.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="Image/db13af7526d741b7a4f10475b2f25796-1280.jpeg" alt="Eiffel Tower" />
+        <h4>Eiffel Tower</h4>
+        <span>Paris, France</span>
+      </div>
+      <div class="card">
+        <img src="Image/TajMahalReflection_1920x1080.jpg" alt="Taj Mahal" />
+        <h4>Taj Mahal</h4>
+        <span>Agra, India</span>
+      </div>
+      <div class="card">
+        <img src="Image/phra-nang-beach-krabi-1.webp" alt="Krabi" />
+        <h4>Phra Nang Beach</h4>
+        <span>Thailand</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCOVER -->
+  <section class="discover">
+    <div>
+      <h2>A New Way To Discover The World.</h2>
+      <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration.</p>
+      <button>Explore →</button>
+    </div>
+    <img src="Image/Untitled-design-34-2.png" alt="Traveler" />
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="testimonial">
+    <img src="Image/cute-woman-standing-isolated-pointing_171337-33942.jpg" alt="Customer" />
+    <div>
+      <h2>What Our Happy Customers Says.</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Magna eu egestas ut.</p>
+      <strong>Kevin Andrew</strong>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <div class="subscribe">
+    <h2>Subscribe for Our Food Update</h2>
+    <p>There are many variations of passages of Lorem Ipsum available.</p>
+    <form>
+      <input type="email" placeholder="Enter your email here" required />
+      <button>Subscribe</button>
+    </form>
+  </div>
+
+  <footer>
+    © 2026 Travel. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
